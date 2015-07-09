@@ -1,4 +1,4 @@
-Welcome to the NLP-TrackProject wiki!
+## Applying Moses compound splitter
 
 `/home/quiroz/NLP2-Project2/mosesdecoder/scripts/generic/compound-splitter.perl -model ../../mosesCompound_full.model < words_threshold_30.clean > splitter_results`
 
