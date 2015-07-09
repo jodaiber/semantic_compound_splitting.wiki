@@ -18,9 +18,9 @@
 
 `cp /home/quiroz/NLP2-Project2/corpus/tuning/true.de tune.de`
 
-`../../replacementsToMake.sh actual_replacements true.de > toReplace_train`
+`../../replacementsToMake.sh actual_replacements pasted_results > toReplace_train`
 
-`../../replacementsToMake.sh possible_replacements true.de > toReplace_test`
+`../../replacementsToMake.sh possible_replacements pasted_results > toReplace_test`
 
 `../../replace2.sh toReplace_train true.de`
 
